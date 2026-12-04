@@ -1,6 +1,6 @@
 # Privacy Policy for rclone-api
 
-**Last updated:** [Today's Date]
+**Last updated:** 12-04-2026
 
 rclone-api is a personal-use application created solely by the owner to connect to their own Google Drive account.
 
